@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-28 17:46+0000\n"
+"PO-Revision-Date: 2026-12-02 12:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -2622,7 +2622,7 @@ msgstr "Mappato"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_instance__webhook_max_payload_bytes
 msgid "Maximum Webhook Payload"
-msgstr "Dimensione massima del payload webhook"
+msgstr "Dimensione massima del contenuto webhook"
 
 #. module: shopify_connector
 #: model:ir.model.fields.selection,name:shopify_connector.selection__sale_order__shopify_risk_level__medium
@@ -3188,7 +3188,7 @@ msgstr "Tag del contatto"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__payload_digest
 msgid "Payload Digest"
-msgstr "Impronta del payload"
+msgstr "Impronta del contenuto"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_gateway_payment__payment_id
@@ -3453,12 +3453,12 @@ msgstr "Aliquota"
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_order_view_form
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_webhook_event_view_form
 msgid "Raw Payload"
-msgstr "Payload grezzo"
+msgstr "Contenuto grezzo"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__raw_payload
 msgid "Raw Shopify Payload"
-msgstr "Payload Shopify grezzo"
+msgstr "Contenuto Shopify grezzo"
 
 #. module: shopify_connector
 #. odoo-python
@@ -5364,7 +5364,7 @@ msgstr ""
 #: code:addons/shopify_connector/models/instance.py:0
 msgid "The maximum webhook payload must be greater than zero."
 msgstr ""
-"La dimensione massima del payload webhook deve essere maggiore di zero."
+"La dimensione massima del contenuto webhook deve essere maggiore di zero."
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_wizard_view_form
